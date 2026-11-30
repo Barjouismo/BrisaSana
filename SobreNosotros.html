@@ -1,38 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sobre Nosotros</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
     <style>
-        * {
-            box-sizing:border-box;
+        body{
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            padding: 0;
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(110deg, #286d9f, #9bcde2);
         }
-header{
-        align-items: center;
-        align-content: center;
-        grid-area: uno;
-        background-color:#fffbf6;
-        border-radius: 28px 28px 28px 28px;
+
+        header{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 30px;
         }
-.uno{
+
+        nav{
             display: flex;
             justify-content: center;
             gap: 20px;
-            border:2px solid rgb(209 48 77);
-            background-color:white;
-            padding-left: 25px;
-            padding-right: 25px;
-            padding-top:12px;
-            padding-bottom: 12px;
-            border-radius: 20px;
-            margin:0 auto;
-        }
-a{
-            background-color: rgb(255, 255, 255);
-            border-radius: 80px;
             border: 2px solid rgb(209 48 77);
-            padding:15px;
+            background-color: rgb(255, 255, 255);
+            padding-right: 25px;
+            padding-left: 25px;
+            padding-top: 12px;
+            padding-bottom: 12px;
+            border-radius: 60px;
+            width: 1000px;
+            margin: 0 auto;
+            justify-self: center;
+            align-self: center;
+            grid-area: menu;
+        }
+
+        a{
+            background-color: rgb(255, 255, 255);
+            border-radius: 60px;
+            border: 2px solid rgb(209 48 77);
+            padding: 15px;
             color: rgb(209 48 77);
             text-decoration: none;
             width: 150px;
@@ -42,72 +62,45 @@ a{
             font-family: 'Passion One', sans-serif;
             text-align: center;
         }
-body{
-    display: grid;
-    font-family:Arial, sans-serif;
-    padding: 35px;
-    background: linear-gradient(110deg,#d1304d,#FFFFFF);
-    }
-.dos{
-    background-color: #fffbf6;
-    border-radius: 35px;
-    padding: 30px;
 
-    display: grid;
+        a:hover{
+            background-color: rgb(209 48 77);
+            color: rgb(255, 255, 255);
+            transform: scale(1.1);
+            position: relative;
+            bottom: 5px;
+            transition: 0.3s;
+        }
 
-    grid-template-columns: 45% 50%;
-    grid-template-rows: 15% 70% 15%;
+        .dos{
+            background-color: #fffbf6;
+            border-radius: 35px;
+            padding: 30px;
+            margin: 20px 30px 0;
+            flex: 1;
+            display: grid;
+            grid-template-columns: 45% 50%;
+            grid-template-rows: 15% 70%;
+            grid-template-areas:
+                "menu menu"
+                "imagen contenido";
+            gap: 20px;
+            align-items: center;
+        }
 
-    grid-template-areas:
-        "menu menu"
-        "imagen contenido"
-        "frase frase";
-
-    gap: 20px;
-    align-items: center;
-}
-.uno{
-    grid-area: menu;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    border: 2px solid rgb(209, 48, 77);
-    background-color: white;
-    padding: 12px 20px;
-    border-radius: 50px;
-    width: 100%;
-    margin: 0 auto;
-}
-a{
-    background-color: white;
-    border-radius: 80px;
-    border: 2px solid rgb(209, 48, 77);
-    padding: 12px;
-    color: rgb(209, 48, 77);
-    text-decoration: none;
-    width: 150px;
-    font-size: 20px;
-    text-align: center;
-}
-a:hover {
-    background-color: rgb(209, 48, 77);
-    color: white;
-    transform: scale(1.05);
-}
-.contenido {
+        .contenido{
             grid-area: contenido;
         }
 
-.titulo {
+        .titulo{
             color: #d1304d;
             font-size: 75px;
             font-weight: 900;
             line-height: 1.05;
             margin: 0 auto;
         }
-.descripcion {
+
+        .descripcion{
             background-color: #f2c1ca;
             border-radius: 30px;
             padding: 18px 15px;
@@ -116,58 +109,120 @@ a:hover {
             text-align: justify;
             margin: 0;
         }
-.tres {
-            grid-area: frase;
-            background-color: #fffdf5;
-            padding: 20px 10px;
-            text-align: center;
-            color: #d1304d;
-            font-size: 26px;
-            font-weight: bold;
+
+        .imagen{
+            grid-area: imagen;
         }
 
+        footer{
+            background-color: rgb(209 48 77);
+            font-family: "DM Serif Display", serif;
+            padding: 20px 30px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 30px 30px 0 0;
+            min-height: 70px;
+        }
+
+        .logo{
+            background-color: white;
+            border-radius: 70px;
+            width: 230px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            color: rgb(32, 110, 166);
+        }
+
+        .cruz{
+            background-color: rgb(255, 255, 255);
+            color: rgb(209, 48, 77);
+            border: 2px solid rgb(32, 110, 166);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin-right: 12px;
+        }
+
+        .pp{
+            display: block;
+            color: rgb(184, 225, 241);
+        }
+
+        .frase{
+            color: white;
+            font-size: 20px;
+            text-align: center;
+            margin: 0;
+        }
     </style>
-    </head>
+</head>
+
 <body>
+
     <main class="dos">
 
-<nav class="uno">
-    <a href="Inicio.html">Inicio</a>
-    <a href="MisionYVision.html">Misión y Visión</a>
-    <a href="SobreNosotros.html">Sobre Nosotros</a>
-    <a href="propuesta.html">Propuesta</a>
-    <a href="Contactanos.html">Contactanos</a>
-</nav>
+        <nav class="uno">
+            <a href="Inicio.html">Inicio</a>
+            <a href="MisionYVision.html">Misión y Visión</a>
+            <a href="SobreNosotros.html">Nosotros</a>
+            <a href="propuesta.html">Propuesta</a>
+            <a href="Contactanos.html">Contactanos</a>
+        </nav>
 
-<div class="imagen" >
-    <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
-    padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
-    border-radius: 8px; will-change: transform;">
-    <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
-    src="https://www.canva.com/design/DAHb4Z5vNFw/I-fL3gDK5UwtmrfQ7jw-JQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
-    </iframe>
-</div>
+        <div class="imagen">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+            padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+            border-radius: 8px; will-change: transform;">
 
-</div>
+                <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHb4Z5vNFw/I-fL3gDK5UwtmrfQ7jw-JQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+                </iframe>
 
-<div class="contenido">
-    <h1 class="titulo">
-        SOBRE<br>
-        NOSOTROS
-    </h1>
-<p class="descripcion">
-    El proyecto busca impulsar la salud escolar,
-    implementando un área de enfermería equipada,
-    promoviendo el autocuidado en los estudiantes
-    y promover la bioseguridad y el bienestar en
-    el Colegio Pedro Poveda.
-</p>
-</div>
+            </div>
+        </div>
 
-<footer class="tres">
-    La Unidad Educativa Pedro Poveda cuenta con una enfermería equipada.
-</footer>
+        <div class="contenido">
+
+            <h1 class="titulo">
+                SOBRE<br>
+                NOSOTROS
+            </h1>
+
+            <p class="descripcion">
+                El proyecto busca impulsar la salud escolar,
+                implementando un área de enfermería equipada,
+                promoviendo el autocuidado en los estudiantes
+                y promover la bioseguridad y el bienestar en
+                el Colegio Pedro Poveda.
+            </p>
+
+        </div>
 
     </main>
+
+    <footer>
+
+        <div class="logo">
+
+            <p class="cruz">✚</p>
+
+            <p class="bs">
+                Enfermería
+                <span class="pp">Colegio Pedro Poveda</span>
+            </p>
+
+        </div>
+
+    </footer>
+
 </body>
 </html>
+

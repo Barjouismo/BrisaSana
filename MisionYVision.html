@@ -1,164 +1,178 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Gravitas+One&display=swap" rel="stylesheet">
-     <style>
-      /* Menú */ 
-      header{            
-            align-items: center;
-            align-content: center;
-            grid-area: uno;
+    <title>Misión y Visión</title>
 
+    <!-- Fuentes -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* BODY */
+
+        body{
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            padding: 0;
+            margin: 0;
+            min-height: 100vh;
+            background-color: white;
         }
-        
+
+        /* MAIN */
+
+        .dos{
+            background-color: white;
+            border-radius: 35px;
+            padding: 30px;
+            margin: 20px 30px 0;
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 100px 1fr;
+            grid-template-areas:
+                "menu menu"
+                "mision vision";
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        /* MENU */
+
         nav{
+            grid-area: menu;
             display: flex;
             justify-content: center;
+            align-items: center;
             gap: 20px;
             border: 2px solid rgb(209 48 77);
             background-color: rgb(255, 255, 255);
-            padding-right: 25px;
-            padding-left: 25px;
-            padding-top: 12px;
-            padding-bottom: 12px;
+            padding: 12px 25px;
             border-radius: 60px;
-            width: 1000px;
+            width: 950px;
             margin: 0 auto;
         }
-
 
         a{
             background-color: rgb(255, 255, 255);
             border-radius: 60px;
             border: 2px solid rgb(209 48 77);
-            padding:15px;
+            padding: 15px;
             color: rgb(209 48 77);
             text-decoration: none;
             width: 150px;
             font-size: 25px;
-            justify-content: center;
-            justify-items: center;
             font-family: 'Passion One', sans-serif;
             text-align: center;
         }
 
-
         a:hover{
             background-color: rgb(209 48 77);
             color: rgb(255, 255, 255);
-            size: 10px;
             transform: scale(1.1);
             transition: 0.3s;
             position: relative;
-            bottom: 7px;
+            bottom: 5px;
         }
- 
-        /* Body */
- #Mision{
-   width:800px;
-   height:680px;
-    background-color: #b6dfef;
-    position: relative;
-    left:90px;
-    top:20px;
-    border-radius:40px;
- }
 
-#Mision:hover{
-    transform: rotate(-5deg);
-    transition: 0.3s;
-}
+        /* MISION */
 
+        #Mision{
+            grid-area: mision;
+            background-color: #b6dfef;
+            border-radius: 40px;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+        }
 
- #Vision{
-    width:800px;
-    height:680px;
-    background-color:#d1304d;
-    position: relative;
-    right:900px;
-    top:120px;
-    border-radius: 40px;
- }
+        #Mision:hover{
+            transform: rotate(-2deg);
+            transition: 0.3s;
+        }
 
-#Vision:hover{
-        transform: rotate(-5deg);
-    transition: 0.3s;
-}
+        /* VISION */
 
- .tres{
-    grid-area: tres;
- background-color: #ffffff;
- }
+        #Vision{
+            grid-area: vision;
+            background-color: #d1304d;
+            border-radius: 40px;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+        }
 
- body{
-    background: white;
-    display: grid;
-    grid-template-rows: 100px 350px 100px ;
-    grid-template-columns: 50% 50%;
-    grid-template-areas: 
-    "uno uno"
-    "tres tres"
-    ;
- }
-  #M{
-      font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-      font-size:20ex;
-      color:#206ea6;
-      padding-left:60px;
-      margin-top:40px;
-  }
-  #V{
-   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-   font-size:20ex;
-   color:#ffffff;   
-   padding-left:60px;
-   margin-top:40px;
-  }
-  .pe{
-   font-family:"Gravitas One", serif;
-   font-size:40px;
-   color:#ffffff;
-   padding: 20px;
-   padding-left: 50px;
-   position:relative;
-   bottom:110px;
-  }
-  .parrafo{
-   font-family: "Gravitas One", serif;
-   font-size:40px;
-   color:#ffffff;
-   padding-left:20px;
-   position:relative;
-   bottom:140px;
-  }
+        #Vision:hover{
+            transform: rotate(2deg);
+            transition: 0.3s;
+        }
 
-  /*FOOTER*/
-  footer{
+        /* TITULOS */
+
+        #M{
+            font-family: 'Anton', sans-serif;
+            font-size: 110px;
+            color: #206ea6;
+            margin: 0;
+        }
+
+        #V{
+            font-family: 'Anton', sans-serif;
+            font-size: 110px;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        /* PARRAFOS */
+
+        .pe{
+            font-family: "Gravitas One", serif;
+            font-size: 28px;
+            color: #ffffff;
+            margin-top: 25px;
+            line-height: 1.5;
+        }
+
+        .parrafo{
+            font-family: "Gravitas One", serif;
+            font-size: 28px;
+            color: #ffffff;
+            margin-top: 25px;
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+
+        footer{
             background-color: rgb(209 48 77);
             font-family: "DM Serif Display", serif;
-            grid-area: tre;
             padding: 30px;
-            margin-top: 103px;
+            margin-top: 0;
             display: flex;
             align-items: center;
             border-radius: 30px 30px 0 0;
             height: 50px;
-            width: 1852px;
-            position:relative;
-            right:1912px;
-            top:177px;
+            box-sizing: content-box;
+            position: relative;
+            width: auto;
         }
+
         .logo{
             background-color: white;
             border-radius: 70px;
@@ -167,8 +181,9 @@
             display: flex;
             align-items: center;
             padding: 10px;
-            color:rgb(32, 110, 166);
+            color: rgb(32, 110, 166);
         }
+
         .cruz{
             background-color: rgb(255, 255, 255);
             color: rgb(209, 48, 77);
@@ -182,51 +197,126 @@
             font-size: 30px;
             margin-right: 12px;
         }
+
         .pp{
             display: block;
-            color:rgb(184, 225, 241);
+            color: rgb(184, 225, 241);
         }
 
- @media (max-width:700px) {
-   body{
- display: grid;
-    grid-template-rows: 300px 800px 300px ;
-    grid-template-columns: 33% 33% 34%;
-    grid-template-areas: 
-    "uno uno uno "
-    "dos dos dos"
-    "tres cuatro cinco"
-    ;
-   }
-  
-   }
+        /* PANTALLAS PEQUEÑAS */
 
- </style>
+        @media (max-width: 700px){
+
+            .dos{
+                display: grid;
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+                grid-template-areas:
+                    "menu"
+                    "mision"
+                    "vision";
+                margin: 15px;
+                padding: 20px;
+            }
+
+            nav{
+                width: auto;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            a{
+                width: 110px;
+                font-size: 20px;
+            }
+
+            #Mision, #Vision{
+                min-height: 450px;
+                padding: 25px;
+            }
+
+            #M, #V{
+                font-size: 75px;
+            }
+
+            .pe, .parrafo{
+                font-size: 20px;
+            }
+
+            footer{
+                padding: 20px;
+                height: 50px;
+            }
+
+        }
+
+    </style>
 </head>
-
-   <header>
-   <nav>
-   <a href="index.html">Inicio</a>
-    <a href="productos.html">Misión y Visión</a>
-    <a href="nosotros.html">Nosotros</a>
-    <a href="servicios.html">Equipamiento</a>
-    <a href="MisionYVision.html">Contactanos</a>
-   </nav>
-   </header>
 
 <body>
 
-   <div class="contenedor">3</div>
-      <div id="Vision"><h2 id="V">VISIÓN</h2><p class="parrafo">Lograr la confianza de los estudiantes de todos los niveles como enfermería del colegio para que puedan sentirse seguros de acudir a nosotros ante cualquier inconveniente por nuestro amplio y completo material</p></div>
-      <div id="Mision"><h2 id="M">MISIÓN</h2><p class="pe">Ayudar a los estudiantes dentro de las instalaciones del colegio ante cualquier inconveniente que pueda surgir, con el material completo y neccesario</p></div>
-      <footer>
-    <div class="logo">
-    <p class="cruz">✚</p>
-        <p class="bs">
-        Enfermería
-            <span class="pp">Colegio Pedro Poveda</span>
-        </p>
-    </div> 
-</footer>
-   </body>
+    <main class="dos">
+
+        <!-- MENU -->
+
+        <nav>
+            <a href="Inicio.html">Inicio</a>
+            <a href="MisionYVision.html">Misión y Visión</a>
+            <a href="SobreNosotros.html">Nosotros</a>
+            <a href="propuesta.html">Propuesta</a>
+            <a href="Contactanos.html">Contactanos</a>
+        </nav>
+
+        <!-- MISION -->
+
+        <div id="Mision">
+
+            <h2 id="M">MISIÓN</h2>
+
+            <p class="pe">
+                Ayudar a los estudiantes dentro de las
+                instalaciones del colegio ante cualquier
+                inconveniente que pueda surgir, con el
+                material completo y necesario.
+            </p>
+
+        </div>
+
+        <!-- VISION -->
+
+        <div id="Vision">
+
+            <h2 id="V">VISIÓN</h2>
+
+            <p class="parrafo">
+                Lograr la confianza de los estudiantes
+                de todos los niveles hacia la enfermería
+                del colegio, para que puedan sentirse
+                seguros de acudir a nosotros ante cualquier
+                inconveniente, gracias a nuestro amplio
+                y completo material.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="logo">
+
+            <p class="cruz">✚</p>
+
+            <p class="bs">
+                Enfermería
+                <span class="pp">Colegio Pedro Poveda</span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
 </html>
