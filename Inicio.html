@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio</title>
 
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
@@ -353,6 +355,28 @@
         </p>
     </div> 
     </footer>
+
+<script>
+    $(document).ready(function(){
+
+        $(".Logo").mouseenter(function(){
+            $(this).css("transform", "rotate(15deg)");
+        });
+
+        $(".Logo").mouseleave(function(){
+            $(this).css("transform", "rotate(0deg)");
+        });
+
+        $(".UnU").click(function(){
+            $(this).css("color", "rgb(32, 110, 166)");
+        });
+
+        $(".UwU").click(function(){
+            $(this).css("color", "rgb(209, 48, 77)");
+        });
+
+    });
+</script>
 
 </body>
 </html>
