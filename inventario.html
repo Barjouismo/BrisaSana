@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inventario</title>
-
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <style>
         body {
             background-color: #9bcde1;
@@ -139,10 +138,21 @@ button{
             </article>
         </section>
     </main>
-    <script>
-        function verMaterial(material) {
-            alert("Has seleccionado: " + material);
-        }
-    </script>
+  <script>
+    $(document).ready(function() {
+        $(".tarjeta").hide();
+        $(".tarjeta").each(function(index) {
+            $(this).delay(500 * index).fadeIn(1000);
+        });
+        $(".tarjeta").hover(
+            function() {
+                $(this).find("img").css("border-color", "#d12e50");
+            },
+            function() {
+                $(this).find("img").css("border-color", "#375a68");
+            }
+        );
+    });
+</script>
 </body>
 </html>
