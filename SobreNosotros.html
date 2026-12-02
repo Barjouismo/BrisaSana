@@ -5,12 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Nosotros</title>
-
+   <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
 
     <style>
         body{
@@ -222,7 +223,25 @@
         </div>
 
     </footer>
+ <script>
+           $("nav a").hover(
+    function(){
+$(this).stop().animate({
+width: "170px"
+}, 200);
+},
+function(){
+$(this).stop().animate({
+width: "150px"
+}, 200);
+}
+);
+$(".titulo").hide().slideDown(1000);
+    $(".descripcion").hide().fadeIn(1500);
 
+    $(".imagen").hide().fadeIn(1800);
+
+ </script>
 </body>
 </html>
 
